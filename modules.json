@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2076,7 +2076,7 @@
           "ru": "Что сказали наши гости?"
         },
         "metin": {
-          "tr": "Histogram çubuğuna dokunun, o yıldız düzeyindeki başlıklar süzülsün. Kurgusal demo verisi; 5 üzerinden.",
+          "tr": "Histogram çubuğuna dokunun, o yıldız düzeyindeki başlıklar süzülsün.; 5 üzerinden.",
           "en": "Tap a histogram bar to filter the topics at that star level. Fictional demo data; out of 5.",
           "ar": "المس شريط المدرج لتصفية البنود عند ذلك المستوى من النجوم. بيانات تجريبية افتراضية؛ من 5.",
           "de": "Tippen Sie auf einen Histogrammbalken, um die Titel dieser Sternestufe zu filtern. Fiktive Demodaten; von 5.",
@@ -2109,7 +2109,7 @@
           "ru": "Во двор, в сад или к морю"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2377,7 +2377,7 @@
           "ru": "Begonvil Otel"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2648,7 +2648,7 @@
           "ru": "Последние номера на октябрьские выходные"
         },
         "metin": {
-          "tr": "Fiyatlar tarihe ve doluluğa göre değiştiği için konaklama talebiyle yazılı bildirilir. Kurgusal demo doluluk verisi.",
+          "tr": "Fiyatlar tarihe ve doluluğa göre değiştiği için konaklama talebiyle yazılı bildirilir..",
           "en": "Prices vary by date and occupancy, so they are sent in writing with your stay request. Fictional demo occupancy data.",
           "ar": "تختلف الأسعار حسب التاريخ والإشغال، لذا تُرسل كتابيًا مع طلب الإقامة. بيانات إشغال تجريبية افتراضية.",
           "de": "Da die Preise je nach Datum und Auslastung variieren, werden sie mit der Unterkunftsanfrage schriftlich mitgeteilt. Fiktive Demo-Belegungsdaten.",
@@ -2954,7 +2954,7 @@
         },
         "nlText": {
           "tr": "Sezon açılışı ve feribot saatleri için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for the season opening and ferry times. No data is stored on this demo site.",
+          "en": "Leave your e-mail for the season opening and ferry times. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني لمواعيد افتتاح الموسم وأوقات العبّارة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für Saisonstart und Fährzeiten. Auf dieser Demo-Seite werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы узнать об открытии сезона и расписании паромов. На этом демо-сайте данные не сохраняются."
@@ -3068,7 +3068,7 @@
           "ru": "День в отеле, в четырёх альбомах"
         },
         "metin": {
-          "tr": "Albüm kapağına dokunun; görseller tam ekran açılır, oklarla gezin. Görseller temsilîdir. Fiyatlar tarihe ve doluluğa göre değiştiği için konaklama talebiyle yazılı bildirilir.",
+          "tr": "Albüm kapağına dokunun; görseller tam ekran açılır, oklarla gezin. Fiyatlar tarihe ve doluluğa göre değiştiği için konaklama talebiyle yazılı bildirilir.",
           "en": "Tap an album cover; the images open full screen, browse with the arrows. Images are representative. Prices vary by date and occupancy, so they are sent in writing with your stay request.",
           "ar": "المس غلاف الألبوم؛ تُفتح الصور بملء الشاشة وتنقّل بالأسهم. الصور تمثيلية. تختلف الأسعار حسب التاريخ والإشغال، لذا تُرسل كتابيًا مع طلب الإقامة.",
           "de": "Tippen Sie auf ein Albumcover; die Bilder öffnen sich im Vollbildmodus, blättern Sie mit den Pfeilen. Bilder sind repräsentativ. Da die Preise je nach Datum und Belegung variieren, werden sie schriftlich mit Ihrer Buchungsanfrage mitgeteilt.",
